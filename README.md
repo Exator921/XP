@@ -73,7 +73,10 @@ Press select to force quite.
 >
 > - *<sub>Custom versions of the game can be requested, leave a comment in Discussions and I will get to you with contact info.  If you'd like assets to be changed you must provide your own assets.</sub>*
 
+>[!IMPORTANT]
+>This game is playable on it's current version, however be aware there may be some bugs and the game (despite an attempt to optimize it) may be a little resource intensive. Updates for this game and develpoment for other ports are also on hiatius so if you want to try to improve anything, use the XP.unitypackge to do so and make your own ports. Just be sure to credit the source as I did spend almost a year working on this game and do plan to come back to it.
+
 
 ### **[XP Download](http://u.pc.cd/CXXrtalK)**
 
-*<sub>© 2024 Exator911</sub>*
+*<sub>© 2026 Exator911</sub>*
